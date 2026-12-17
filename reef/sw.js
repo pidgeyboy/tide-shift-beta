@@ -1,4 +1,4 @@
-const version="3289f05a35581241",files=["index.html","app.webmanifest","icon.png","icon-180.png","icon-192.png","assets/fredoka-latin-600-normal-C4zohCW5.woff2","assets/index-BKtLE8zB.js","assets/index-BU1jQN3i.css"];
+const version="1ace761b417a46f8",files=["index.html","app.webmanifest","icon.png","icon-180.png","icon-192.png","assets/fredoka-latin-600-normal-C4zohCW5.woff2","assets/index-BU1jQN3i.css","assets/index-DCKCrBEx.js"];
 ﻿// The packer injects files and a content hash. Never cache tester URLs or analytics.
 const root = self.registration.scope;
 const prefix = "reef-shell:" + root + ":";
